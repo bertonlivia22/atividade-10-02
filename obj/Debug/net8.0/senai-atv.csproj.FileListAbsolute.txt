@@ -1,0 +1,15 @@
+C:\Users\452481624\Documents\senai-atv\bin\Debug\net8.0\senai-atv.exe
+C:\Users\452481624\Documents\senai-atv\bin\Debug\net8.0\senai-atv.deps.json
+C:\Users\452481624\Documents\senai-atv\bin\Debug\net8.0\senai-atv.runtimeconfig.json
+C:\Users\452481624\Documents\senai-atv\bin\Debug\net8.0\senai-atv.dll
+C:\Users\452481624\Documents\senai-atv\bin\Debug\net8.0\senai-atv.pdb
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.AssemblyInfoInputs.cache
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.AssemblyInfo.cs
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.csproj.CoreCompileInputs.cache
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.sourcelink.json
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.dll
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\refint\senai-atv.dll
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.pdb
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\senai-atv.genruntimeconfig.cache
+C:\Users\452481624\Documents\senai-atv\obj\Debug\net8.0\ref\senai-atv.dll
